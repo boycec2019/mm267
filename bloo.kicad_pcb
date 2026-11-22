@@ -28219,6 +28219,18 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "shore shore shoreee"
+		(at 102.2 90 0)
+		(layer "B.SilkS")
+		(uuid "125b55d2-f68f-4d29-ada6-86b36d6ecc8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "ni guay"
 		(at 127.8 149.4 0)
 		(layer "B.SilkS")
